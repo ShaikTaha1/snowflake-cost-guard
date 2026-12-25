@@ -1,0 +1,9 @@
+[project]
+name = "snowflake-cost-guard"
+version = "0.1.0"
+description = "Snowflake/warehouse FinOps analyzer for credit burn, partition pruning, disk spilling, and SQL anti-patterns."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+snowflake-cost-guard = "cost_guard.cli:main"

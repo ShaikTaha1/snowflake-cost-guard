@@ -1,0 +1,5 @@
+query_id,warehouse_name,warehouse_size,role_name,execution_seconds,bytes_scanned,partitions_scanned,partitions_total,bytes_spilled_to_remote_storage,query_text
+Q-1001,BI_WH,LARGE,ANALYST,420,9800000000,980,1000,1200000000,SELECT * FROM fact_orders CROSS JOIN dim_customer
+Q-1002,ETL_WH,MEDIUM,DATA_ENG,85,420000000,12,500,0,SELECT order_id FROM stg_orders WHERE order_date = '2026-12-24'
+Q-1003,AD_HOC_WH,XLARGE,BI_VIEWER,180,150000000,50,200,0,SELECT customer_id FROM dim_customer WHERE is_current = 1
+Q-1004,BI_WH,SMALL,ANALYST,45,90000000,8,400,0,SELECT date_key FROM mart_daily_revenue WHERE date_key >= '2026-12-01'
