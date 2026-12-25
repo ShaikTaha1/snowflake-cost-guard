@@ -8,6 +8,10 @@ Zero-dependency **Snowflake & cloud warehouse FinOps analyzer**. Reads exported 
 
 ## Workflow
 
+<p align="center">
+  <img src="./assets/finops-guard.svg" alt="Snowflake Cost Guard FinOps Workflow" width="100%" />
+</p>
+
 ```mermaid
 flowchart LR
     A["QUERY_HISTORY CSV Export"] --> B["Credit Burn Aggregator\n(warehouse / role)"]
