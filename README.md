@@ -16,6 +16,12 @@ flowchart LR
     C --> D
 ```
 
+## Architecture Decision & Edge-Case Tests
+
+- **ADR:** [`docs/ADR-001-finops-attribution.md`](docs/ADR-001-finops-attribution.md) — Snowflake credit multipliers, heuristic attribution model, and invoice-reconciliation caveats.
+- **Edge-Case Tests:** [`tests/test_edge_cases.py`](tests/test_edge_cases.py) — zero-partition safety and `--max-usd` CI budget exit code (**3/3 tests passing**).
+- **Governance:** [`SECURITY.md`](SECURITY.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md)
+
 ## Quick Start
 
 ```bash
